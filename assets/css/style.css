@@ -379,6 +379,9 @@ h1 span, h2 span, h3 span, h4 span {
   font-size: 3.8em;
   font-weight: 500;
 }
+.content h2.title-1 {
+  margin-bottom: 4rem;
+}
 .content .title-2 {
   font-size: 2em;
   font-weight: 400;
@@ -391,11 +394,10 @@ h1 span, h2 span, h3 span, h4 span {
 .content__box {
   display: flex;
   justify-content: space-around;
-  height: 80rem;
+  height: -moz-fit-content;
+  height: fit-content;
   width: 100%;
-}
-.content__box-top {
-  height: 50rem;
+  padding: 40px 0;
 }
 .content__box-image {
   display: block;
@@ -429,9 +431,13 @@ h1 span, h2 span, h3 span, h4 span {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  gap: 4rem;
 }
 .content__box-inner .text {
   font-size: 2.2em;
+}
+.content__box-inner .text + .text {
+  margin-top: 2rem;
 }
 .content__box .download {
   font-size: 2em;
@@ -446,6 +452,12 @@ h1 span, h2 span, h3 span, h4 span {
   display: flex;
   flex-direction: column;
   align-items: center;
+}
+.content__box.grid {
+  row-gap: 3rem;
+}
+.content__box:last-child {
+  padding-bottom: 8rem;
 }
 
 .services {
@@ -478,11 +490,11 @@ h1 span, h2 span, h3 span, h4 span {
   background-size: 8.4em 6em;
 }
 .services-item .service__icon-anim {
-  background-image: url(../images/icon/gears.svg);
+  background-image: url(../images/icon/anim.svg);
   background-size: 8.4em 9em;
 }
 .services-item .service__icon-cross {
-  background-image: url(../images/icon/ipad.svg);
+  background-image: url(../images/icon/gears.svg);
   background-size: 8.4em 8em;
 }
 .services-item .service__title {
@@ -495,34 +507,25 @@ h1 span, h2 span, h3 span, h4 span {
   overflow: hidden;
   font-size: 1.6em;
 }
+.services__cta {
+  margin-top: 4rem;
+  font-size: 2rem;
+}
 
 .grid {
   display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  -moz-column-gap: 5em;
+       column-gap: 5em;
   align-items: start;
-  grid-template-columns: repeat(6, 1fr);
 }
 .grid .title-1 {
   align-self: center;
   justify-self: center;
-  grid-column: 3/span 2;
+  grid-column: 1/-1;
 }
-.grid-row-1 {
-  grid-row-start: 1;
-}
-.grid-row-2 {
-  grid-row-start: 2;
-}
-.grid-row-3 {
-  grid-row-start: 3;
-}
-.grid-row-4 {
-  grid-row-start: 4;
-}
-.grid-column-1 {
-  grid-column: 1/span 3;
-}
-.grid-column-2 {
-  grid-column: 4/span 3;
+.grid h2.title-1 {
+  margin: 0;
 }
 
 .progress__bar {
@@ -537,7 +540,6 @@ h1 span, h2 span, h3 span, h4 span {
   margin-left: 1.25em;
 }
 .progress__bar-line {
-  width: 90%;
   height: 2em;
   background-color: #333232;
   border: 0.19em solid #252424;
@@ -1089,6 +1091,15 @@ h1 span, h2 span, h3 span, h4 span {
 
 #cursor.hidden, #aura.hidden {
   transform: scale(0.001);
+}
+
+.link {
+  font-weight: 500;
+  color: #BD1600;
+  transition: color 0.3s ease-in-out;
+}
+.link:hover {
+  color: rgb(255, 38.9603174603, 10.5);
 }
 
 .modal {

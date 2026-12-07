@@ -54,13 +54,18 @@
 		
 		<main class="content">
 			<h1 class="title-1">Обо <span>мне</span></h1>
-			<h2 class="title-2">Несколько слов про <span>меня</span></h2>
+			<h2 class="title-2">Превращаю макеты в <span>быстрые</span> и <span>аккуратные</span> сайты</h2>
 			
 			<section class="content__box content__box-top">
 				<div class="content__box-inner">
 					<h2 class="title-1">Я креативный <span>веб-разработчик</span> из Республики Беларусь</h2>
-					<p class="text">Меня зовут Евженко Антон. Я обучаюсь и занимаюсь front-end разработкой более двух лет. Более подробно о моих навыках можно узнать погуляв по сайту, в частности во вкладках "Блог" и "Портфолио". Немного о себе: По первому образованию я являюсь преподавателем физики и информатики. Так же есть степень магистра физико-математических наук. Помимо веб-разработки, увлекаюсь научпопом, музыкой, компьютерными играми и др.</p>
-					<!-- <a class="download" href="#" download>Скачать резюме</a> -->
+					<div>
+						<p class="text"> Меня зовут Евженко Антон. Более пяти лет занимаюсь веб-разработкой, более трёх из них — коммерческой, в интернет-агентстве <a class="link" href="https://so-use.ru/" target="_blank" rel="noopener">SO.USE</a>. Участвовал в разработке и поддержке 50+ проектов — от точечных правок и наполнения CMS до страниц со сложным функционалом: интерактивные формы с валидацией, динамическая фильтрация, интеграции с внешними API.</p>
+				
+						<p class="text"> Работаю с HTML, CSS (Sass, Flexbox, Grid), JavaScript и PHP; основная CMS — 1С-Битрикс, также WordPress и MODX. Придерживаюсь семантической вёрстки и БЭМ: мне важно, чтобы код не просто работал, а оставался понятным через полгода — и мне, и коллегам.</p>
+				
+						<p class="text"> <b>Немного о себе:</b> по образованию я преподаватель физики и информатики, есть степень магистра физико-математических наук. Фундаментальная подготовка помогает быстро разбираться в новых инструментах и объяснять сложное простым языком. Вне работы увлекаюсь научпопом, музыкой и компьютерными играми.</p>
+					</div>
 				</div>
 				<div class="content__box-image">
 					<img src="assets/images/bg-aboutMe.jpg" alt="#">
@@ -71,78 +76,83 @@
 				<h2 class="title-1">Мои <span>Сервисы</span></h2>
 				
 				<div class="services">
-					<div class="services-item">
-						<div class="service__icon service__icon-dev"></div>
-						<h2 class="service__title">Верстка</h2>
+					<article class="services-item">
+						<div class="service__icon service__icon-dev" aria-hidden="true"></div>
+						<h3 class="service__title">Вёрстка по макету</h3>
 						<div class="service__text">
-						<p>Верстка HTML/CSS/SASS/JS без конструкторов на основе ваших макетов PSD или Figma любой сложности</p>
+						<p>Свёрстаю страницу по вашему макету из Figma или PSD — HTML, CSS/Sass, JavaScript, без конструкторов. Семантика, БЭМ, адаптив под мобильные и десктоп, по запросу — Pixel Perfect.</p>
 						</div>
-					</div>
-			
-					<div class="services-item">
-						<div class="service__icon service__icon-anim"></div>
-						<h2 class="service__title">Веб - анимация</h2>
-						<p class="service__text">Анимирую функциональные элементы: пункты меню, кнопки, плитки или активные ссылки.	Использую анимацию в меру, чтобы примененные эффекты не стали навязчивыми</p>
-					</div>
-			
-					<div class="services-item">
-						<div class="service__icon service__icon-cross"></div>
-						<h2 class="service__title">Адаптивная верстка</h2>
-						<p class="service__text">Адаптивная, кроссбраузерная верстка сайтов. По запросу выполняю Pixel Perfect верстку предоставленного шаблона.</p>
-					</div>
+					</article>
+
+					<article class="services-item">
+						<div class="service__icon service__icon-cross" aria-hidden="true"></div>
+						<h3 class="service__title">Доработка и поддержка</h3>
+						<div class="service__text">
+						<p>Правки и новый функционал на существующих сайтах, интеграция вёрстки в CMS (1С-Битрикс, WordPress, MODX), настройка шаблонов и модулей.</p>
+						</div>
+					</article>
+
+					<article class="services-item">
+						<div class="service__icon service__icon-anim" aria-hidden="true"></div>
+						<h3 class="service__title">Веб-анимация</h3>
+						<div class="service__text">
+						<p>Оживляю интерфейс: меню, кнопки, плитки, активные ссылки. Анимация уместная и ненавязчивая — чтобы подчёркивать действия, а не отвлекать от них.</p>
+						</div>
+					</article>
+				</div>
+
+				<div class="services__cta">
+					<p>Нужен сайт или доработка? <a class="link" href="/person.html">Напишите мне</a> — обсудим задачу.</p>
 				</div>
 			</section>
 			
 			<section class="content__box grid">
-			<h2 class="title-1">Мои <span>Навыки</span></h2>
-			
-			<div class="progress__bar grid-column-1 grid-row-2 mb__grid-row-2 mb-grid-column-1">
-				<div class="progress__bar-text">
-					<p>HTML/CSS</p>
+				<h2 class="title-1">Мои <span>Навыки</span></h2>
+			 
+				<div class="progress__bar">
+					<div class="progress__bar-text"><p>HTML/CSS</p></div>
+					<div style="--prog: 93%" data-prog="93%" class="progress__bar-line"></div>
 				</div>
-				<div  style="--prog: 93%" data-prog="93%" class="progress__bar-line"></div>
-			</div>
-			
-			<div class="progress__bar grid-column-1 grid-row-3 mb__grid-row-3 mb-grid-column-1">
-				<div class="progress__bar-text">
-					<p>JavaScript</p>
+			 
+				<div class="progress__bar">
+					<div class="progress__bar-text"><p>Sass</p></div>
+					<div style="--prog: 90%" data-prog="90%" class="progress__bar-line"></div>
 				</div>
-					<div  style="--prog: 48%" data-prog="48%" class="progress__bar-line"></div>
-			</div>
-			
-			<div class="progress__bar grid-column-1 grid-row-4 mb__grid-row-4 mb-grid-column-1">
-				<div class="progress__bar-text">
-					<p>Adobe Photoshop</p>
+			 
+				<div class="progress__bar">
+					<div class="progress__bar-text"><p>JavaScript</p></div>
+					<div style="--prog: 74%" data-prog="74%" class="progress__bar-line"></div>
 				</div>
-					<div  style="--prog: 64%" data-prog="64%" class="progress__bar-line"></div>
-			</div>
-			
-			<div class="progress__bar grid-column-2 grid-row-2 mb__grid-row-5 mb-grid-column-1">
-				<div class="progress__bar-text">
-					<p>Sass</p>
+			 
+				<div class="progress__bar">
+					<div class="progress__bar-text"><p>PHP</p></div>
+					<div style="--prog: 60%" data-prog="60%" class="progress__bar-line"></div>
 				</div>
-				<div  style="--prog: 90%" data-prog="90%" class="progress__bar-line"></div>
-			</div>
-			
-			<div class="progress__bar grid-column-2 grid-row-3 mb__grid-row-6 mb-grid-column-1">
-				<div class="progress__bar-text">
-					<p>Figma</p>
+
+				<div class="progress__bar">
+					<div class="progress__bar-text"><p>1С-Битрикс</p></div>
+					<div style="--prog: 85%" data-prog="85%" class="progress__bar-line"></div>
 				</div>
-				<div  style="--prog: 58%" data-prog="58%" class="progress__bar-line"></div>
-			</div>
-			
-			<div class="progress__bar grid-column-2 grid-row-4 mb__grid-row-7 mb-grid-column-1">
-				<div class="progress__bar-text">
-					<p>Google</p>
+
+				<div class="progress__bar">
+					<div class="progress__bar-text"><p>Figma</p></div>
+					<div style="--prog: 58%" data-prog="58%" class="progress__bar-line"></div>
 				</div>
-				<div  style="--prog: 98.8%" data-prog="98.8%" class="progress__bar-line"></div>
-			</div>
+
+				<div class="progress__bar">
+					<div class="progress__bar-text"><p>Adobe Photoshop</p></div>
+					<div style="--prog: 64%" data-prog="64%" class="progress__bar-line"></div>
+				</div>
+			 
+				<div class="progress__bar">
+					<div class="progress__bar-text"><p>Google</p></div>
+					<div style="--prog: 98.8%" data-prog="98.8%" class="progress__bar-line"></div>
+				</div>
 			</section>
 		</main>
 
 	</div>
 	<footer class="footer">
-		<!-- <img src="assets/images/logo.svg" alt=""> -->
 		<p class="footer__text">Regis.Catonium</p>
 	</footer>
 
