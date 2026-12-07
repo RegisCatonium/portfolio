@@ -10,8 +10,8 @@
 	.title-1
 		font-size: 3.8em
 		font-weight: 500
-	h2.title-1
-		margin-bottom: 4rem
+		&_mb
+			margin-bottom: 4rem
 	.title-2
 		font-size: 2em
 		font-weight: 400
@@ -30,7 +30,7 @@
 		&-image
 			display: block
 			position: relative
-			align-self: flex-end
+			align-self: center
 			width: 48em
 			height: 39em
 			overflow: hidden
@@ -134,8 +134,6 @@
 		align-self: center
 		justify-self: center
 		grid-column: 1 / -1
-	h2.title-1
-		margin: 0
 		
 .progress__bar
 	display: flex
@@ -511,7 +509,7 @@
 		width: 49.5em
 		height: 100%
 		.button-red
-			align-self: center
+			margin: 0 auto
 
 // форма
 .form
@@ -537,6 +535,10 @@
 		height: 9.375em
 		padding: .625em 1.25em
 		resize: none
+
+	&-captcha
+		margin-bottom: 2.8em
+		text-align: center
 //--
 
 // кнопка формы

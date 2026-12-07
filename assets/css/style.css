@@ -379,7 +379,7 @@ h1 span, h2 span, h3 span, h4 span {
   font-size: 3.8em;
   font-weight: 500;
 }
-.content h2.title-1 {
+.content .title-1_mb {
   margin-bottom: 4rem;
 }
 .content .title-2 {
@@ -402,7 +402,7 @@ h1 span, h2 span, h3 span, h4 span {
 .content__box-image {
   display: block;
   position: relative;
-  align-self: flex-end;
+  align-self: center;
   width: 48em;
   height: 39em;
   overflow: hidden;
@@ -523,9 +523,6 @@ h1 span, h2 span, h3 span, h4 span {
   align-self: center;
   justify-self: center;
   grid-column: 1/-1;
-}
-.grid h2.title-1 {
-  margin: 0;
 }
 
 .progress__bar {
@@ -935,7 +932,7 @@ h1 span, h2 span, h3 span, h4 span {
   height: 100%;
 }
 .contact__form .button-red {
-  align-self: center;
+  margin: 0 auto;
 }
 
 .form {
@@ -972,6 +969,10 @@ h1 span, h2 span, h3 span, h4 span {
   height: 9.375em;
   padding: 0.625em 1.25em;
   resize: none;
+}
+.form-captcha {
+  margin-bottom: 2.8em;
+  text-align: center;
 }
 
 .button-red {
