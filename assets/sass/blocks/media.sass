@@ -1,13 +1,5 @@
 // @import "_vars"
 
-/*==========  Desktop First  ==========*/
-
-/* Large Devices, Wide Screens */
-// @media only screen and (max-width : 1200px)
-
-
-
-
 /* Medium Devices, Desktops */
 @media only screen  and (max-width : 992px)
 	.content
@@ -26,6 +18,10 @@
 	.menu__nav-item
 		font-size: 4em
 
+	.docs
+		grid-template-columns: repeat(2, 1fr)
+		&-item__title
+			height: 12%
 
 
 // // /* Small Devices, Tablets */
@@ -44,39 +40,6 @@
 	.button
 		padding-top: .45em 
 
-
-// // /* Extra Small Devices, Phones */
-// @media only screen and (max-width : 480px)
-// 	.transition
-// 		top: -25%
-// 		left: -25%
-// 		transform: skewX(-40deg) translateX(-150em)
-   
-// 	@keyframes anim
-// 		0%
-// 			transform: skewX(-40deg) translateX(-150em)
-// 			z-index: $z-index-max
-// 			top: 0
-// 			left: 0
-
-// 		100%
-// 			transform: skewX(-40deg) translateX(300em)
-// 			z-index: $z-index-max
-// 			top: 0
-// 			left: 0
-			
-// 	.cta 
-// 		transform: skewX(-40deg) translateX(-140em)
-
-// 	@keyframes anim_2
-// 		0%
-// 			z-index: $z-index-anim-bg
-// 			width: 0%
-
-// 		100%
-// 			z-index: $z-index-anim-bg
-// 			width: 450em
-	
 @media only screen and (max-width : 480px)
 	html
 		font-size: 1.2vw
@@ -106,11 +69,9 @@
 			flex-direction: column-reverse
 			height: 35%
 			margin-bottom: 7em
-			
 			.title-1
 				font-size: 3em
 				margin-bottom: 1em
-				// text-align: left
 			.text
 				line-height: 1.8
 				margin-bottom: 1.5em
@@ -184,10 +145,6 @@
 	.recent
 		flex-direction: column
 		align-items: center
-		// height: 27rem
-		// font-size: 2.3rem
-		// margin-top: 5rem
-		// padding-bottom: 5rem
 		height: 19em
 		font-size: 4rem
 		margin-top: 5rem
@@ -198,14 +155,10 @@
 			height: 45rem
 			margin-right: 0
 			margin-bottom: 1em
-			// border-radius: 1em
 		&__title
 			display: flex
 			height: 22.2rem
 			text-align: center
-			// flex-direction: column
-			// justify-content: space-between
-			// text-align: justify
 		&:last-child
 			margin-bottom: 1.5em
 	.categories
@@ -224,17 +177,14 @@
 		font-size: 2.5em
 		line-height: 1.8
 
-
 	.portfolio__section
 		flex-direction: column
-		// flex-direction: column-reverse
 		width: 100%
 		height: 100%
 		margin-left: 0
 		align-items: center
 		&-inner
 			position: static
-			// left: 0
 			width: 71.5rem
 			height: 100%
 			font-size: 2.3em
@@ -245,7 +195,6 @@
 				height: 70%
 				margin-bottom: 1.5em
 				font-size: 1.1em
-				// text-align: justify
 		&-image
 			width: 71.5rem
 			height: 60rem
@@ -280,17 +229,9 @@
 	.info + .info
 		margin-top: 0
 
-// // /* Custom, iPhone Retina */
-// @media only screen and (max-width : 320px)
-// 	.transition
-// 		transform: skewX(-40deg) translateX(-75em)
-
-// 	@keyframes anim
-// 		0%
-// 			transform: skewX(-40deg) translateX(-70em)
-// 			z-index: $z-index-max
-
-// 		100%
-// 			transform: skewX(-40deg) translateX(215em)
-// 			z-index: $z-index-max
-
+	.docs
+		grid-template-columns: 1fr
+		width: 100%
+		&-item__title
+			height: fit-content
+			padding: 1.5em
