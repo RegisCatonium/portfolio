@@ -1,0 +1,16 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal portfolio website",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "build:css": "sass assets/scss/style.scss assets/css/style.css",
+    "watch:css": "sass --watch assets/scss/style.scss:assets/css/style.css"
+  },
+  "devDependencies": {
+    "sass": "^2.2.0"
+  }
+}
